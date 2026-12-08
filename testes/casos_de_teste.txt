@@ -1,0 +1,75 @@
+# CASOS DE TESTE — ÁRVORE TRIE
+
+**Equipe:** 4  
+**Tema:** Trie (Árvore de Prefixos)  
+**Linguagem:** C
+
+## Como executar os testes
+
+1. Abra o terminal na pasta do projeto.
+2. Entre na pasta `codigo`:
+   ```bash
+   cd codigo
+   ```
+3. Compile o programa:
+   ```bash
+   gcc -Wall -Wextra -std=c11 main.c trie.c -o trie
+   ```
+4. Execute:
+   ```bash
+   ./trie
+   ```
+5. Siga as opções do menu e compare os resultados com os resultados esperados abaixo.
+
+**Importante:** execute cada caso em uma nova execução do programa, começando com a Trie vazia.
+
+---
+
+## Caso de teste 1 — Inserção e listagem de palavras
+
+**Objetivo:** verificar se o programa consegue inserir palavras e listar todas as palavras armazenadas.
+
+**Entradas:**
+
+1. Inserir `casa`.
+2. Inserir `carro`.
+3. Inserir `cachorro`.
+4. Inserir `dado`.
+5. Inserir `dama`.
+6. Listar todas as palavras.
+
+**Resultado esperado:**
+
+As cinco palavras devem ser armazenadas e exibidas na listagem:
+
+```text
+cachorro
+carro
+casa
+dado
+dama
+```
+
+A listagem deve apresentar cada palavra completa uma única vez, em ordem alfabética.
+
+## Caso de teste 2 — Busca de palavras completas
+
+**Objetivo:** verificar se o programa distingue uma palavra armazenada de uma palavra inexistente.
+
+**Entradas:**
+
+1. Inserir `casa`.
+2. Inserir `carro`.
+3. Buscar `casa`.
+4. Buscar `carro`.
+5. Buscar `caneta`.
+
+**Resultado esperado:**
+
+- `casa`: palavra encontrada.
+- `carro`: palavra encontrada.
+- `caneta`: palavra não encontrada.
+
+## Caso de teste 3 — Busca por prefixos
+
+**Objetivo:** verificar se o
